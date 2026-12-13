@@ -10,10 +10,10 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.24%",
-    "time": 933,
-    "timeDay": 1118,
-    "timeWeek": 1053,
-    "timeMonth": 989,
+    "time": 934,
+    "timeDay": 1152,
+    "timeWeek": 1145,
+    "timeMonth": 1005,
     "timeYear": 984,
     "dailyMinutesDown": {
       "2026-01-29": 17,
@@ -59,11 +59,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.85%",
-    "time": 479,
-    "timeDay": 498,
-    "timeWeek": 419,
-    "timeMonth": 439,
-    "timeYear": 488,
+    "time": 480,
+    "timeDay": 784,
+    "timeWeek": 543,
+    "timeMonth": 461,
+    "timeYear": 489,
     "dailyMinutesDown": {
       "2026-01-31": 21,
       "2026-02-08": 16,
@@ -97,11 +97,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.20%",
-    "time": 1921,
-    "timeDay": 2976,
-    "timeWeek": 2499,
-    "timeMonth": 2276,
-    "timeYear": 2004,
+    "time": 1925,
+    "timeDay": 2807,
+    "timeWeek": 2479,
+    "timeMonth": 2317,
+    "timeYear": 2006,
     "dailyMinutesDown": {
       "2026-01-29": 17,
       "2026-01-31": 21,
@@ -146,7 +146,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/coursespaces.ubc.ca.ico",
     "slug": "course-spaces",
     "status": "down",
-    "uptime": "12.88%",
+    "uptime": "12.87%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -157,7 +157,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-12": 822,
+      "2026-12-13": 703,
+      "2026-12-12": 1440,
       "2026-12-11": 1440,
       "2026-12-10": 1440,
       "2026-12-09": 1440,
@@ -520,8 +521,7 @@
       "2025-12-17": 1440,
       "2025-12-16": 1440,
       "2025-12-15": 1440,
-      "2025-12-14": 1440,
-      "2025-12-13": 1440
+      "2025-12-14": 1440
     }
   }
 ]
