@@ -11,10 +11,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.24%",
     "time": 927,
-    "timeDay": 407,
-    "timeWeek": 334,
-    "timeMonth": 790,
-    "timeYear": 974,
+    "timeDay": 452,
+    "timeWeek": 376,
+    "timeMonth": 779,
+    "timeYear": 973,
     "dailyMinutesDown": {
       "2026-01-29": 17,
       "2026-01-31": 21,
@@ -60,9 +60,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.85%",
     "time": 481,
-    "timeDay": 490,
-    "timeWeek": 512,
-    "timeMonth": 454,
+    "timeDay": 690,
+    "timeWeek": 547,
+    "timeMonth": 462,
     "timeYear": 491,
     "dailyMinutesDown": {
       "2026-01-31": 21,
@@ -98,10 +98,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.20%",
     "time": 1925,
-    "timeDay": 338,
-    "timeWeek": 410,
-    "timeMonth": 1804,
-    "timeYear": 1981,
+    "timeDay": 478,
+    "timeWeek": 473,
+    "timeMonth": 1762,
+    "timeYear": 1978,
     "dailyMinutesDown": {
       "2026-01-29": 17,
       "2026-01-31": 21,
@@ -146,7 +146,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/coursespaces.ubc.ca.ico",
     "slug": "course-spaces",
     "status": "down",
-    "uptime": "12.82%",
+    "uptime": "12.81%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -157,7 +157,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-23": 289,
+      "2026-12-24": 294,
+      "2026-12-23": 1440,
       "2026-12-22": 1440,
       "2026-12-21": 1440,
       "2026-12-20": 1440,
@@ -520,8 +521,7 @@
       "2025-12-28": 1440,
       "2025-12-27": 1440,
       "2025-12-26": 1440,
-      "2025-12-25": 1440,
-      "2025-12-24": 1440
+      "2025-12-25": 1440
     }
   }
 ]
